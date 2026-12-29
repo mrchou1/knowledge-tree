@@ -1,0 +1,64 @@
+# Dependencies & local package store
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Local SQLite database & personal study data
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Environment variables & private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Exported seeds, backups & logs
+*.seed
+*.bak
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Internal dev context, design docs & AI assistant configs (do not publish)
+PROJECT_CONTEXT.md
+*CONTEXT*.md
+DESIGN*.md
+PLAN*.md
+SCRATCH*.md
+TODO*.md
+NOTES*.md
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+docs/internal/
+docs/design/
+.plans/
+.claude/
+.cursor/
+.cursorrules
+.gemini/
+.agent/
+.windsurf/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

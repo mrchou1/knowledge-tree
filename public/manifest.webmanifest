@@ -1,0 +1,17 @@
+{
+  "name": "知树 · Knowledge Tree",
+  "short_name": "知树",
+  "description": "基于马斯克知识树七步法的本地优先个人 AI 智能学习系统",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F5EF",
+  "theme_color": "#2E6B3C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
